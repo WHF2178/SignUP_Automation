@@ -59,7 +59,7 @@ Place the required sample files inside the `documents/` folder:
 6. Run the script ''violia''
 
 ```
-python cleanCode.py
+python signupAutomationScript.py
 ```
 
 Enter the OTP in the terminal when prompted.
