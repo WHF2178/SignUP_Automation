@@ -1,0 +1,54 @@
+SIGNUP FORM – MANUAL QA NOTES
+
+I tested the signup form manually to see what kind of information each field accepts and what it rejects. 
+I also used Playwright to automate parts of the signup process.
+
+Here are the main things I found:
+
+PERSONAL DETAILS
+- First and last name: Accept letters, numbers, hyphens and dots. No length limit noticed and 
+    minimum 2 character
+- Email: Only @<name>.com format
+- Password: At least 8 characters [including one capital letter and one special character]
+- Phone number: Numbers only. Letters are not accepted.
+- Verification code: Numbers only.
+
+AGENCY DETAILS
+- Agency name and role: Accept letters, numbers and spaces. No length limit noticed.
+- Agency email: Must follow the @<name>.com format.
+- Agency address: Accepts letters, numbers, symbols and spaces. No length limit noticed.
+
+PERSONAL EXPERIENCE
+- Students recruited each year: Numbers only.
+- Success metric: Must be between 1 and 100. Zero and non-numeric values are not accepted.
+- Focus area: Accepts letters, numbers, symbols and spaces.
+
+VERIFICATION AND DOCUMENTS
+- Business registration number: Accepts numbers. No length limit noticed.
+- Business document: Maximum file size is 5 MB so beyond its size is not accepted.
+  Accepted formats shown during testing: PNG, JPG, PDF, DOCX, CSV, XLSX and PPT.
+
+
+## QUICK TEST NOTES
+
+- P01 - First and last name: Letters, numbers, hyphens and dots accepted
+- P02 - Email: @<name>.com format
+- P03 - Password: Minimum 8 characters, one capital and one special character
+- P04 - Phone number: Numbers only
+- P05 - Verification code: Numbers only
+- A01 - Agency name and role: Text, numbers and spaces accepted
+- A02 - Agency email: Must match the @<name>.com format
+- A03 - Agency address: Text, numbers, symbols and spaces accepted
+- E01 - Students recruited: Numbers only
+- E02 - Success metric: Values from 1 to 100 accepted, 0 and other alphabet and symbols are eradicated
+- E03 - Focus area: Text, numbers, symbols and spaces accepted
+- V01 - Registration number: Numbers accepted
+- V02 - Document upload: Maximum 5 MB; listed file formats accepted
+
+
+##TESTING APPROACH
+
+I prefer manual testing when exploring an application because it lets me try different inputs and see how the form responds. 
+I also  use automation when a test needs to be repeated or when it can save time. 
+For this signup form I used both manual testing and Playwright automation.
+lastly, These are the validation behaviours I observed during testing.
